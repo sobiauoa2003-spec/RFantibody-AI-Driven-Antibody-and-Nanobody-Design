@@ -1,0 +1,14 @@
+category,label,value
+Confidence,pAE (Å),10.810
+Confidence,Interaction pAE (Å),19.270
+Confidence,pLDDT,0.880
+Backbone agreement,Target-aligned antibody RMSD (Å),32.160
+Backbone agreement,Target-aligned CDR RMSD (Å),23.410
+Backbone agreement,Framework-aligned antibody RMSD (Å),0.710
+Backbone agreement,Framework-aligned CDR RMSD (Å),1.420
+Per-loop RMSD,H1 RMSD (Å),1.800
+Per-loop RMSD,H2 RMSD (Å),0.640
+Per-loop RMSD,H3 RMSD (Å),1.490
+Per-loop RMSD,L1 RMSD (Å),
+Per-loop RMSD,L2 RMSD (Å),
+Per-loop RMSD,L3 RMSD (Å),

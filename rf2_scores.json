@@ -1,0 +1,14 @@
+{
+  "design_0": {
+    "interaction_pae": 19.27,
+    "pae": 10.81,
+    "pred_lddt": 0.88,
+    "target_aligned_antibody_rmsd": 32.16,
+    "target_aligned_cdr_rmsd": 23.41,
+    "framework_aligned_antibody_rmsd": 0.71,
+    "framework_aligned_cdr_rmsd": 1.42,
+    "framework_aligned_H1_rmsd": 1.8,
+    "framework_aligned_H2_rmsd": 0.64,
+    "framework_aligned_H3_rmsd": 1.49
+  }
+}
